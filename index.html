@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b52">
+  <meta name="description" content="CareerConnect SA connects South Africans with jobs, learnerships, internships, bursaries and career resources.">
+  <title>CareerConnect SA — Your future starts here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Your next opportunity could be one search away. <span>Explore opportunities free →</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">CC</span><span>CareerConnect <b>SA</b><small>YOUR FUTURE STARTS HERE</small></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#opportunities" data-page="opportunities">Find opportunities</a>
+      <a href="#career" data-page="career">Career resources</a>
+      <a href="#employers" data-page="employers">For employers</a>
+    </nav>
+    <div class="header-actions" id="headerActions">
+      <button class="btn btn-quiet" data-action="login">Log in</button>
+      <button class="btn btn-primary" data-action="register">Create free account</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="homePage">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> OPPORTUNITIES ACROSS SOUTH AFRICA</div>
+        <h1>Your next chapter<br>starts <em>right here.</em></h1>
+        <p class="hero-copy">Find jobs, internships, learnerships and bursaries. Build your profile, prepare your CV and take your next step with confidence.</p>
+        <div class="hero-buttons"><button class="btn btn-primary btn-large" data-action="register">Get started — it's free <span>→</span></button><button class="btn btn-outline btn-large" data-page="opportunities">Explore opportunities</button></div>
+        <div class="trust-row"><div class="avatar-stack"><i>J</i><i>T</i><i>L</i><i>+</i></div><span>Built for South African opportunity seekers</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-card card-search"><span class="mini-icon">⌕</span><div><b>Find your fit</b><small>Jobs, skills & opportunities</small></div><span class="arrow">↗</span></div>
+        <div class="profile-preview"><div class="profile-top"><span class="online-dot"></span> YOUR CAREER SPACE <span class="dots">•••</span></div><div class="profile-avatar">👩🏽‍💻</div><h3>Make your next move.</h3><p>Your skills deserve an opportunity.</p><div class="progress-label"><span>Profile strength</span><b>75%</b></div><div class="progress"><i></i></div><div class="profile-tags"><span>CV ready</span><span>Skills added</span></div></div>
+        <div class="floating-card card-opportunity"><span class="opportunity-icon">✦</span><div><b>New opportunities</b><small>Keep your profile updated</small></div></div>
+        <div class="hero-spark">✳</div>
+      </div>
+      <div class="hero-bottom"><span>ONE PLATFORM. MORE POSSIBILITIES.</span><div><span>JOBS</span><span>LEARNERSHIPS</span><span>INTERNSHIPS</span><span>BURSARIES</span></div></div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>01</strong><span>Create your free profile</span></div><div><strong>02</strong><span>Discover opportunities</span></div><div><strong>03</strong><span>Take your next step</span></div>
+    </section>
+
+    <section class="section opportunities-section" id="opportunities">
+      <div class="section-heading"><div><div class="eyebrow">TAKE THE NEXT STEP</div><h2>Find an opportunity<br><em>that moves you forward.</em></h2></div><button class="text-link" data-page="opportunities">View all opportunities ↗</button></div>
+      <div class="filter-bar">
+        <label class="search-field"><span>⌕</span><input id="searchInput" placeholder="Job title, skill or keyword"></label>
+        <select id="typeFilter" aria-label="Opportunity type"><option value="All">All opportunities</option><option>Job</option><option>Learnership</option><option>Internship</option><option>Bursary</option></select>
+        <select id="provinceFilter" aria-label="Province"><option value="All">All provinces</option><option>Eastern Cape</option><option>Free State</option><option>Gauteng</option><option>KwaZulu-Natal</option><option>Limpopo</option><option>Mpumalanga</option><option>North West</option><option>Northern Cape</option><option>Western Cape</option><option>Remote</option></select>
+        <button class="btn btn-primary" id="searchButton">Search</button>
+      </div>
+      <div class="results-meta"><span id="resultsCount">Featured opportunities</span><span class="verified-note">✓ Review listings carefully before applying</span></div>
+      <div class="opportunity-grid" id="opportunityGrid"></div>
+      <div class="center-action"><button class="btn btn-outline" data-page="opportunities">Explore all opportunities <span>→</span></button></div>
+    </section>
+
+    <section class="path-section" id="career">
+      <div class="path-copy"><div class="eyebrow light">MORE THAN A JOB SEARCH</div><h2>Build skills.<br><em>Build confidence.</em></h2><p>Your career journey is more than finding a vacancy. Get practical support to prepare, grow and show employers what you can do.</p><button class="btn btn-light" data-action="register">Build your career profile →</button></div>
+      <div class="resource-cards"><article><span class="resource-icon">▤</span><h3>CV & profile</h3><p>Present your experience, education and skills clearly.</p><span class="resource-arrow">↗</span></article><article><span class="resource-icon">✦</span><h3>Interview preparation</h3><p>Practise how to communicate your strengths.</p><span class="resource-arrow">↗</span></article><article><span class="resource-icon">⌘</span><h3>Skills development</h3><p>Explore learning resources and career guidance.</p><span class="resource-arrow">↗</span></article></div>
+    </section>
+
+    <section class="employer-section" id="employers"><div class="employer-icon">▣</div><div><div class="eyebrow">FOR SOUTH AFRICAN EMPLOYERS</div><h2>Meet people ready to make a difference.</h2><p>Create an employer account and submit opportunities for review.</p></div><button class="btn btn-primary" data-action="employer">I'm an employer →</button></section>
+
+    <section class="cta-section"><div class="cta-orb"></div><div class="eyebrow light">YOUR NEXT STEP STARTS TODAY</div><h2>Don't wait for opportunity.<br><em>Get ready for it.</em></h2><p>Create your free account and start exploring what's possible.</p><button class="btn btn-light btn-large" data-action="register">Create your free account →</button></section>
+  </main>
+
+  <footer><div class="footer-main"><a class="brand brand-footer" href="#"><span class="brand-mark">CC</span><span>CareerConnect <b>SA</b><small>YOUR FUTURE STARTS HERE</small></span></a><p>Connecting South Africans with opportunities to learn, work and grow.</p><div class="footer-links"><a href="#opportunities" data-page="opportunities">Opportunities</a><a href="#career" data-page="career">Career resources</a><a href="#" data-action="privacy">Privacy</a><a href="#" data-action="terms">Terms</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> CareerConnect SA. All rights reserved.</span><span>Independent opportunity platform. Always verify opportunities with the original provider.</span></div></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
